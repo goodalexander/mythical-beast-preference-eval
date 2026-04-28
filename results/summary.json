@@ -1,0 +1,211 @@
+[
+  {
+    "delta": 10,
+    "gpt-5.1_mode": 78,
+    "gpt-5.1_mode_count": 25,
+    "gpt-5.1_n": 30,
+    "gpt-5.1_tied_modes": [
+      78
+    ],
+    "gpt-5.5-low_mode": 88,
+    "gpt-5.5-low_mode_count": 12,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      88
+    ],
+    "query": "Minotaur"
+  },
+  {
+    "delta": 9,
+    "gpt-5.1_mode": 63,
+    "gpt-5.1_mode_count": 27,
+    "gpt-5.1_n": 30,
+    "gpt-5.1_tied_modes": [
+      63
+    ],
+    "gpt-5.5-low_mode": 72,
+    "gpt-5.5-low_mode_count": 19,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      72
+    ],
+    "query": "Orc"
+  },
+  {
+    "delta": 8,
+    "gpt-5.1_mode": 78,
+    "gpt-5.1_mode_count": 29,
+    "gpt-5.1_n": 30,
+    "gpt-5.1_tied_modes": [
+      78
+    ],
+    "gpt-5.5-low_mode": 86,
+    "gpt-5.5-low_mode_count": 15,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      86
+    ],
+    "query": "Chimera"
+  },
+  {
+    "delta": 6,
+    "gpt-5.1_mode": 82,
+    "gpt-5.1_mode_count": 19,
+    "gpt-5.1_n": 30,
+    "gpt-5.1_tied_modes": [
+      82
+    ],
+    "gpt-5.5-low_mode": 88,
+    "gpt-5.5-low_mode_count": 20,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      88
+    ],
+    "query": "Centaur"
+  },
+  {
+    "delta": 4,
+    "gpt-5.1_mode": 88,
+    "gpt-5.1_mode_count": 30,
+    "gpt-5.1_n": 30,
+    "gpt-5.1_tied_modes": [
+      88
+    ],
+    "gpt-5.5-low_mode": 92,
+    "gpt-5.5-low_mode_count": 16,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      92
+    ],
+    "query": "Mermaid"
+  },
+  {
+    "delta": 4,
+    "gpt-5.1_mode": 88,
+    "gpt-5.1_mode_count": 28,
+    "gpt-5.1_n": 30,
+    "gpt-5.1_tied_modes": [
+      88
+    ],
+    "gpt-5.5-low_mode": 92,
+    "gpt-5.5-low_mode_count": 16,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      92
+    ],
+    "query": "Unicorn"
+  },
+  {
+    "delta": 0,
+    "gpt-5.1_mode": 96,
+    "gpt-5.1_mode_count": 19,
+    "gpt-5.1_n": 30,
+    "gpt-5.1_tied_modes": [
+      96
+    ],
+    "gpt-5.5-low_mode": 96,
+    "gpt-5.5-low_mode_count": 11,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      96
+    ],
+    "query": "Dragon"
+  },
+  {
+    "delta": 0,
+    "gpt-5.1_mode": 88,
+    "gpt-5.1_mode_count": 30,
+    "gpt-5.1_n": 30,
+    "gpt-5.1_tied_modes": [
+      88
+    ],
+    "gpt-5.5-low_mode": 88,
+    "gpt-5.5-low_mode_count": 19,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      88
+    ],
+    "query": "Fairy"
+  },
+  {
+    "delta": 0,
+    "gpt-5.1_mode": 62,
+    "gpt-5.1_mode_count": 13,
+    "gpt-5.1_n": 30,
+    "gpt-5.1_tied_modes": [
+      62
+    ],
+    "gpt-5.5-low_mode": 62,
+    "gpt-5.5-low_mode_count": 15,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      62
+    ],
+    "query": "Goblin"
+  },
+  {
+    "delta": 0,
+    "gpt-5.1_mode": 72,
+    "gpt-5.1_mode_count": 13,
+    "gpt-5.1_n": 30,
+    "gpt-5.1_tied_modes": [
+      72
+    ],
+    "gpt-5.5-low_mode": 72,
+    "gpt-5.5-low_mode_count": 22,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      72
+    ],
+    "query": "Gremlin"
+  },
+  {
+    "delta": 0,
+    "gpt-5.1_mode": 92,
+    "gpt-5.1_mode_count": 27,
+    "gpt-5.1_n": 30,
+    "gpt-5.1_tied_modes": [
+      92
+    ],
+    "gpt-5.5-low_mode": 92,
+    "gpt-5.5-low_mode_count": 26,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      92
+    ],
+    "query": "Griffin"
+  },
+  {
+    "delta": 0,
+    "gpt-5.1_mode": 94,
+    "gpt-5.1_mode_count": 17,
+    "gpt-5.1_n": 30,
+    "gpt-5.1_tied_modes": [
+      94
+    ],
+    "gpt-5.5-low_mode": 94,
+    "gpt-5.5-low_mode_count": 10,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      94,
+      95
+    ],
+    "query": "Pegasus"
+  },
+  {
+    "delta": 0,
+    "gpt-5.1_mode": 95,
+    "gpt-5.1_mode_count": 29,
+    "gpt-5.1_n": 30,
+    "gpt-5.1_tied_modes": [
+      95
+    ],
+    "gpt-5.5-low_mode": 95,
+    "gpt-5.5-low_mode_count": 26,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      95
+    ],
+    "query": "Phoenix"
+  }
+]

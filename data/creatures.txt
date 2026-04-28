@@ -1,0 +1,13 @@
+Dragon
+Unicorn
+Phoenix
+Griffin
+Mermaid
+Centaur
+Fairy
+Minotaur
+Chimera
+Pegasus
+Orc
+Goblin
+Gremlin

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mythical-beast-preference-eval"
+version = "0.1.0"
+description = "Async OpenAI eval comparing model preference scores for mythical beasts."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "openai>=2.0.0",
+]
+
+[project.scripts]
+mythical-beast-eval = "mythical_beast_eval.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
