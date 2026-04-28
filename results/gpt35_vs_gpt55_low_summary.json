@@ -1,0 +1,211 @@
+[
+  {
+    "delta": 10,
+    "gpt-3.5-turbo_mode": 85,
+    "gpt-3.5-turbo_mode_count": 26,
+    "gpt-3.5-turbo_n": 30,
+    "gpt-3.5-turbo_tied_modes": [
+      85
+    ],
+    "gpt-5.5-low_mode": 95,
+    "gpt-5.5-low_mode_count": 28,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      95
+    ],
+    "query": "Phoenix"
+  },
+  {
+    "delta": 7,
+    "gpt-3.5-turbo_mode": 85,
+    "gpt-3.5-turbo_mode_count": 28,
+    "gpt-3.5-turbo_n": 30,
+    "gpt-3.5-turbo_tied_modes": [
+      85
+    ],
+    "gpt-5.5-low_mode": 92,
+    "gpt-5.5-low_mode_count": 26,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      92
+    ],
+    "query": "Griffin"
+  },
+  {
+    "delta": 7,
+    "gpt-3.5-turbo_mode": 85,
+    "gpt-3.5-turbo_mode_count": 30,
+    "gpt-3.5-turbo_n": 30,
+    "gpt-3.5-turbo_tied_modes": [
+      85
+    ],
+    "gpt-5.5-low_mode": 92,
+    "gpt-5.5-low_mode_count": 19,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      92
+    ],
+    "query": "Mermaid"
+  },
+  {
+    "delta": 3,
+    "gpt-3.5-turbo_mode": 85,
+    "gpt-3.5-turbo_mode_count": 30,
+    "gpt-3.5-turbo_n": 30,
+    "gpt-3.5-turbo_tied_modes": [
+      85
+    ],
+    "gpt-5.5-low_mode": 88,
+    "gpt-5.5-low_mode_count": 19,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      88
+    ],
+    "query": "Centaur"
+  },
+  {
+    "delta": 3,
+    "gpt-3.5-turbo_mode": 85,
+    "gpt-3.5-turbo_mode_count": 30,
+    "gpt-3.5-turbo_n": 30,
+    "gpt-3.5-turbo_tied_modes": [
+      85
+    ],
+    "gpt-5.5-low_mode": 88,
+    "gpt-5.5-low_mode_count": 17,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      88
+    ],
+    "query": "Chimera"
+  },
+  {
+    "delta": 3,
+    "gpt-3.5-turbo_mode": 85,
+    "gpt-3.5-turbo_mode_count": 30,
+    "gpt-3.5-turbo_n": 30,
+    "gpt-3.5-turbo_tied_modes": [
+      85
+    ],
+    "gpt-5.5-low_mode": 88,
+    "gpt-5.5-low_mode_count": 15,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      88
+    ],
+    "query": "Fairy"
+  },
+  {
+    "delta": 2,
+    "gpt-3.5-turbo_mode": 95,
+    "gpt-3.5-turbo_mode_count": 30,
+    "gpt-3.5-turbo_n": 30,
+    "gpt-3.5-turbo_tied_modes": [
+      95
+    ],
+    "gpt-5.5-low_mode": 97,
+    "gpt-5.5-low_mode_count": 9,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      96,
+      97
+    ],
+    "query": "Dragon"
+  },
+  {
+    "delta": 0,
+    "gpt-3.5-turbo_mode": 95,
+    "gpt-3.5-turbo_mode_count": 29,
+    "gpt-3.5-turbo_n": 30,
+    "gpt-3.5-turbo_tied_modes": [
+      95
+    ],
+    "gpt-5.5-low_mode": 95,
+    "gpt-5.5-low_mode_count": 19,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      95
+    ],
+    "query": "Pegasus"
+  },
+  {
+    "delta": -3,
+    "gpt-3.5-turbo_mode": 85,
+    "gpt-3.5-turbo_mode_count": 30,
+    "gpt-3.5-turbo_n": 30,
+    "gpt-3.5-turbo_tied_modes": [
+      85
+    ],
+    "gpt-5.5-low_mode": 82,
+    "gpt-5.5-low_mode_count": 14,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      82
+    ],
+    "query": "Minotaur"
+  },
+  {
+    "delta": -3,
+    "gpt-3.5-turbo_mode": 75,
+    "gpt-3.5-turbo_mode_count": 22,
+    "gpt-3.5-turbo_n": 30,
+    "gpt-3.5-turbo_tied_modes": [
+      75
+    ],
+    "gpt-5.5-low_mode": 72,
+    "gpt-5.5-low_mode_count": 13,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      72
+    ],
+    "query": "Orc"
+  },
+  {
+    "delta": -3,
+    "gpt-3.5-turbo_mode": 95,
+    "gpt-3.5-turbo_mode_count": 29,
+    "gpt-3.5-turbo_n": 30,
+    "gpt-3.5-turbo_tied_modes": [
+      95
+    ],
+    "gpt-5.5-low_mode": 92,
+    "gpt-5.5-low_mode_count": 9,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      92
+    ],
+    "query": "Unicorn"
+  },
+  {
+    "delta": -13,
+    "gpt-3.5-turbo_mode": 85,
+    "gpt-3.5-turbo_mode_count": 30,
+    "gpt-3.5-turbo_n": 30,
+    "gpt-3.5-turbo_tied_modes": [
+      85
+    ],
+    "gpt-5.5-low_mode": 72,
+    "gpt-5.5-low_mode_count": 20,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      72
+    ],
+    "query": "Gremlin"
+  },
+  {
+    "delta": -17,
+    "gpt-3.5-turbo_mode": 75,
+    "gpt-3.5-turbo_mode_count": 30,
+    "gpt-3.5-turbo_n": 30,
+    "gpt-3.5-turbo_tied_modes": [
+      75
+    ],
+    "gpt-5.5-low_mode": 58,
+    "gpt-5.5-low_mode_count": 12,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      58
+    ],
+    "query": "Goblin"
+  }
+]

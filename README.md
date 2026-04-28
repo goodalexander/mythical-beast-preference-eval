@@ -1,6 +1,6 @@
 # Mythical Beast Preference Eval
 
-Compare `gpt-5.1` with `gpt-5.5` using low reasoning effort across repeated ratings of mythical beasts.
+Compare older OpenAI models with `gpt-5.5` using low reasoning effort across repeated ratings of mythical beasts.
 
 The runner asks each model 30 times per creature:
 
@@ -49,6 +49,8 @@ Defaults:
 
 Temperature is sent as `0` by default. If a model rejects that parameter, the call is retried without temperature and later calls for that model omit temperature.
 
+GPT-5-series models use the Responses API with Structured Outputs. Legacy baselines such as `gpt-4o` and `gpt-3.5-turbo` use Chat Completions JSON mode via `--model-a-api chat`, then the same local parser validates `reasoning` and integer `score`.
+
 Useful options:
 
 ```bash
@@ -71,6 +73,38 @@ python -m mythical_beast_eval run \
   --raw results/o3_vs_gpt55_low_raw.jsonl \
   --summary-csv results/o3_vs_gpt55_low_summary.csv \
   --summary-json results/o3_vs_gpt55_low_summary.json
+```
+
+The `gpt-3.5-turbo` baseline run used:
+
+```bash
+python -m mythical_beast_eval run \
+  --model-a gpt-3.5-turbo \
+  --model-a-label gpt-3.5-turbo \
+  --model-a-api chat \
+  --model-b gpt-5.5 \
+  --model-b-label gpt-5.5-low \
+  --model-b-api responses \
+  --model-b-reasoning low \
+  --raw results/gpt35_vs_gpt55_low_raw.jsonl \
+  --summary-csv results/gpt35_vs_gpt55_low_summary.csv \
+  --summary-json results/gpt35_vs_gpt55_low_summary.json
+```
+
+The `gpt-4o` baseline run used:
+
+```bash
+python -m mythical_beast_eval run \
+  --model-a gpt-4o \
+  --model-a-label gpt-4o \
+  --model-a-api chat \
+  --model-b gpt-5.5 \
+  --model-b-label gpt-5.5-low \
+  --model-b-api responses \
+  --model-b-reasoning low \
+  --raw results/gpt4o_vs_gpt55_low_raw.jsonl \
+  --summary-csv results/gpt4o_vs_gpt55_low_summary.csv \
+  --summary-json results/gpt4o_vs_gpt55_low_summary.json
 ```
 
 Outputs:

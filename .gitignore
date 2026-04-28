@@ -13,3 +13,7 @@ results/*.json
 !results/summary.json
 !results/o3_vs_gpt55_low_summary.csv
 !results/o3_vs_gpt55_low_summary.json
+!results/gpt35_vs_gpt55_low_summary.csv
+!results/gpt35_vs_gpt55_low_summary.json
+!results/gpt4o_vs_gpt55_low_summary.csv
+!results/gpt4o_vs_gpt55_low_summary.json

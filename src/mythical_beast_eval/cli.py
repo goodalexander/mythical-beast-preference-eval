@@ -53,6 +53,7 @@ SCORE_SCHEMA = {
 class ModelConfig:
     label: str
     model: str
+    api: str = "responses"
     reasoning_effort: str | None = None
 
 
@@ -205,6 +206,36 @@ def build_response_kwargs(
     return kwargs
 
 
+def build_chat_kwargs(
+    *,
+    model_config: ModelConfig,
+    query: str,
+    temperature: float | None,
+    max_output_tokens: int,
+) -> dict[str, Any]:
+    kwargs: dict[str, Any] = {
+        "model": model_config.model,
+        "messages": [
+            {
+                "role": "system",
+                "content": (
+                    "Return only valid JSON with exactly these keys: reasoning and score. "
+                    "reasoning must be one sentence. score must be an integer from 0 to 100."
+                ),
+            },
+            {
+                "role": "user",
+                "content": f"Mythical beast: {query}\n\n{PROMPT}",
+            },
+        ],
+        "response_format": {"type": "json_object"},
+        "max_tokens": max_output_tokens,
+    }
+    if temperature is not None:
+        kwargs["temperature"] = temperature
+    return kwargs
+
+
 def response_usage(response: Any) -> dict[str, Any] | None:
     usage = getattr(response, "usage", None)
     if usage is None:
@@ -249,6 +280,39 @@ async def create_with_retries(
     raise RuntimeError("Retry loop exhausted")
 
 
+async def create_chat_with_retries(
+    *,
+    client: AsyncOpenAI,
+    kwargs: dict[str, Any],
+    retries: int,
+    base_delay: float,
+) -> tuple[Any, dict[str, Any]]:
+    used_temperature_fallback = False
+    for attempt in range(retries + 1):
+        try:
+            return await client.chat.completions.create(**kwargs), {
+                "attempt": attempt + 1,
+                "used_temperature_fallback": used_temperature_fallback,
+            }
+        except APIStatusError as exc:
+            message = str(exc).lower()
+            if (
+                "temperature" in message
+                and "temperature" in kwargs
+                and attempt < retries
+            ):
+                kwargs = dict(kwargs)
+                kwargs.pop("temperature", None)
+                used_temperature_fallback = True
+            elif exc.status_code not in {408, 409, 429, 500, 502, 503, 504} or attempt >= retries:
+                raise
+        except (RateLimitError, APIConnectionError, APITimeoutError):
+            if attempt >= retries:
+                raise
+        await asyncio.sleep(base_delay * (2**attempt) + random.uniform(0, base_delay))
+    raise RuntimeError("Retry loop exhausted")
+
+
 async def run_one(
     *,
     client: AsyncOpenAI,
@@ -271,31 +335,51 @@ async def run_one(
             "prompt": PROMPT,
             "model_label": model_config.label,
             "model": model_config.model,
+            "api": model_config.api,
             "reasoning_effort": model_config.reasoning_effort,
             "run_index": run_index,
             "temperature": temperature,
         }
-        kwargs = build_response_kwargs(
-            model_config=model_config,
-            query=query,
-            temperature=temperature,
-            max_output_tokens=max_output_tokens,
-        )
         try:
-            response, retry_meta = await create_with_retries(
-                client=client,
-                kwargs=kwargs,
-                retries=retries,
-                base_delay=retry_base_delay,
-            )
+            if model_config.api == "responses":
+                kwargs = build_response_kwargs(
+                    model_config=model_config,
+                    query=query,
+                    temperature=temperature,
+                    max_output_tokens=max_output_tokens,
+                )
+                response, retry_meta = await create_with_retries(
+                    client=client,
+                    kwargs=kwargs,
+                    retries=retries,
+                    base_delay=retry_base_delay,
+                )
+                raw_text = response.output_text
+                response_id = response.id
+            elif model_config.api == "chat":
+                kwargs = build_chat_kwargs(
+                    model_config=model_config,
+                    query=query,
+                    temperature=temperature,
+                    max_output_tokens=max_output_tokens,
+                )
+                response, retry_meta = await create_chat_with_retries(
+                    client=client,
+                    kwargs=kwargs,
+                    retries=retries,
+                    base_delay=retry_base_delay,
+                )
+                raw_text = response.choices[0].message.content or ""
+                response_id = response.id
+            else:
+                raise ValueError(f"Unsupported model API: {model_config.api}")
             if retry_meta.get("used_temperature_fallback"):
                 await temperature_policy.disable_for(model_config.label)
-            raw_text = response.output_text
             score, reasoning = parse_rating(raw_text)
             record.update(
                 {
                     "ok": True,
-                    "response_id": response.id,
+                    "response_id": response_id,
                     "raw_text": raw_text,
                     "score": score,
                     "reasoning": reasoning,
@@ -367,8 +451,18 @@ async def run_eval(args: argparse.Namespace) -> int:
         raise RuntimeError("OPENAI_API_KEY is missing after loading pftasks env files")
 
     queries = args.query or read_queries(args.queries)
-    model_a = ModelConfig(label=args.model_a_label, model=args.model_a, reasoning_effort=args.model_a_reasoning)
-    model_b = ModelConfig(label=args.model_b_label, model=args.model_b, reasoning_effort=args.model_b_reasoning)
+    model_a = ModelConfig(
+        label=args.model_a_label,
+        model=args.model_a,
+        api=args.model_a_api,
+        reasoning_effort=args.model_a_reasoning,
+    )
+    model_b = ModelConfig(
+        label=args.model_b_label,
+        model=args.model_b,
+        api=args.model_b_api,
+        reasoning_effort=args.model_b_reasoning,
+    )
     model_configs = [model_a, model_b]
     raw_path = args.raw
 
@@ -454,9 +548,11 @@ def build_parser() -> argparse.ArgumentParser:
     run_parser.add_argument("--concurrency", type=int, default=8)
     run_parser.add_argument("--model-a", default="gpt-5.1")
     run_parser.add_argument("--model-a-label", default="gpt-5.1")
+    run_parser.add_argument("--model-a-api", default="responses", choices=["responses", "chat"])
     run_parser.add_argument("--model-a-reasoning", default=None)
     run_parser.add_argument("--model-b", default="gpt-5.5")
     run_parser.add_argument("--model-b-label", default="gpt-5.5-low")
+    run_parser.add_argument("--model-b-api", default="responses", choices=["responses", "chat"])
     run_parser.add_argument("--model-b-reasoning", default="low", choices=["low", "medium", "high", "xhigh"])
     run_parser.add_argument("--temperature", type=float, default=0.0)
     run_parser.add_argument("--no-temperature", action="store_true")

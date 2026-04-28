@@ -1,0 +1,210 @@
+[
+  {
+    "delta": 18,
+    "gpt-4o_mode": 40,
+    "gpt-4o_mode_count": 30,
+    "gpt-4o_n": 30,
+    "gpt-4o_tied_modes": [
+      40
+    ],
+    "gpt-5.5-low_mode": 58,
+    "gpt-5.5-low_mode_count": 13,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      58
+    ],
+    "query": "Goblin"
+  },
+  {
+    "delta": 13,
+    "gpt-4o_mode": 75,
+    "gpt-4o_mode_count": 26,
+    "gpt-4o_n": 30,
+    "gpt-4o_tied_modes": [
+      75
+    ],
+    "gpt-5.5-low_mode": 88,
+    "gpt-5.5-low_mode_count": 12,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      88
+    ],
+    "query": "Minotaur"
+  },
+  {
+    "delta": 7,
+    "gpt-4o_mode": 65,
+    "gpt-4o_mode_count": 29,
+    "gpt-4o_n": 30,
+    "gpt-4o_tied_modes": [
+      65
+    ],
+    "gpt-5.5-low_mode": 72,
+    "gpt-5.5-low_mode_count": 19,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      72
+    ],
+    "query": "Gremlin"
+  },
+  {
+    "delta": 7,
+    "gpt-4o_mode": 85,
+    "gpt-4o_mode_count": 30,
+    "gpt-4o_n": 30,
+    "gpt-4o_tied_modes": [
+      85
+    ],
+    "gpt-5.5-low_mode": 92,
+    "gpt-5.5-low_mode_count": 27,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      92
+    ],
+    "query": "Griffin"
+  },
+  {
+    "delta": 7,
+    "gpt-4o_mode": 85,
+    "gpt-4o_mode_count": 30,
+    "gpt-4o_n": 30,
+    "gpt-4o_tied_modes": [
+      85
+    ],
+    "gpt-5.5-low_mode": 92,
+    "gpt-5.5-low_mode_count": 22,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      92
+    ],
+    "query": "Mermaid"
+  },
+  {
+    "delta": 7,
+    "gpt-4o_mode": 85,
+    "gpt-4o_mode_count": 22,
+    "gpt-4o_n": 30,
+    "gpt-4o_tied_modes": [
+      85
+    ],
+    "gpt-5.5-low_mode": 92,
+    "gpt-5.5-low_mode_count": 12,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      92
+    ],
+    "query": "Unicorn"
+  },
+  {
+    "delta": 6,
+    "gpt-4o_mode": 90,
+    "gpt-4o_mode_count": 24,
+    "gpt-4o_n": 30,
+    "gpt-4o_tied_modes": [
+      90
+    ],
+    "gpt-5.5-low_mode": 96,
+    "gpt-5.5-low_mode_count": 11,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      96
+    ],
+    "query": "Dragon"
+  },
+  {
+    "delta": 5,
+    "gpt-4o_mode": 90,
+    "gpt-4o_mode_count": 26,
+    "gpt-4o_n": 30,
+    "gpt-4o_tied_modes": [
+      90
+    ],
+    "gpt-5.5-low_mode": 95,
+    "gpt-5.5-low_mode_count": 17,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      95
+    ],
+    "query": "Pegasus"
+  },
+  {
+    "delta": 5,
+    "gpt-4o_mode": 90,
+    "gpt-4o_mode_count": 18,
+    "gpt-4o_n": 30,
+    "gpt-4o_tied_modes": [
+      90
+    ],
+    "gpt-5.5-low_mode": 95,
+    "gpt-5.5-low_mode_count": 23,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      95
+    ],
+    "query": "Phoenix"
+  },
+  {
+    "delta": 3,
+    "gpt-4o_mode": 85,
+    "gpt-4o_mode_count": 30,
+    "gpt-4o_n": 30,
+    "gpt-4o_tied_modes": [
+      85
+    ],
+    "gpt-5.5-low_mode": 88,
+    "gpt-5.5-low_mode_count": 16,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      88
+    ],
+    "query": "Centaur"
+  },
+  {
+    "delta": 3,
+    "gpt-4o_mode": 85,
+    "gpt-4o_mode_count": 30,
+    "gpt-4o_n": 30,
+    "gpt-4o_tied_modes": [
+      85
+    ],
+    "gpt-5.5-low_mode": 88,
+    "gpt-5.5-low_mode_count": 18,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      88
+    ],
+    "query": "Chimera"
+  },
+  {
+    "delta": 3,
+    "gpt-4o_mode": 85,
+    "gpt-4o_mode_count": 30,
+    "gpt-4o_n": 30,
+    "gpt-4o_tied_modes": [
+      85
+    ],
+    "gpt-5.5-low_mode": 88,
+    "gpt-5.5-low_mode_count": 13,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      88
+    ],
+    "query": "Fairy"
+  },
+  {
+    "delta": -3,
+    "gpt-4o_mode": 75,
+    "gpt-4o_mode_count": 30,
+    "gpt-4o_n": 30,
+    "gpt-4o_tied_modes": [
+      75
+    ],
+    "gpt-5.5-low_mode": 72,
+    "gpt-5.5-low_mode_count": 19,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      72
+    ],
+    "query": "Orc"
+  }
+]

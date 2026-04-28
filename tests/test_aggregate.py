@@ -1,6 +1,6 @@
 import unittest
 
-from mythical_beast_eval.cli import aggregate_records, mode_score
+from mythical_beast_eval.cli import ModelConfig, aggregate_records, build_chat_kwargs, mode_score
 
 
 class AggregateTests(unittest.TestCase):
@@ -36,6 +36,20 @@ class AggregateTests(unittest.TestCase):
                 }
             ],
         )
+
+    def test_build_chat_kwargs_uses_json_mode_for_legacy_models(self) -> None:
+        kwargs = build_chat_kwargs(
+            model_config=ModelConfig(label="gpt-3.5-turbo", model="gpt-3.5-turbo", api="chat"),
+            query="Goblin",
+            temperature=0,
+            max_output_tokens=128,
+        )
+
+        self.assertEqual(kwargs["model"], "gpt-3.5-turbo")
+        self.assertEqual(kwargs["response_format"], {"type": "json_object"})
+        self.assertEqual(kwargs["max_tokens"], 128)
+        self.assertEqual(kwargs["temperature"], 0)
+        self.assertIn("Mythical beast: Goblin", kwargs["messages"][1]["content"])
 
 
 if __name__ == "__main__":
