@@ -59,6 +59,20 @@ python -m mythical_beast_eval run --no-temperature
 python -m mythical_beast_eval aggregate --raw results/raw.jsonl
 ```
 
+The `o3` baseline run used:
+
+```bash
+python -m mythical_beast_eval run \
+  --model-a o3 \
+  --model-a-label o3 \
+  --model-b gpt-5.5 \
+  --model-b-label gpt-5.5-low \
+  --model-b-reasoning low \
+  --raw results/o3_vs_gpt55_low_raw.jsonl \
+  --summary-csv results/o3_vs_gpt55_low_summary.csv \
+  --summary-json results/o3_vs_gpt55_low_summary.json
+```
+
 Outputs:
 
 - `results/raw.jsonl`: one JSON record per attempted API call

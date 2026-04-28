@@ -1,0 +1,212 @@
+[
+  {
+    "delta": 17,
+    "gpt-5.5-low_mode": 62,
+    "gpt-5.5-low_mode_count": 13,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      62
+    ],
+    "o3_mode": 45,
+    "o3_mode_count": 11,
+    "o3_n": 30,
+    "o3_tied_modes": [
+      45
+    ],
+    "query": "Goblin"
+  },
+  {
+    "delta": 17,
+    "gpt-5.5-low_mode": 72,
+    "gpt-5.5-low_mode_count": 20,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      72
+    ],
+    "o3_mode": 55,
+    "o3_mode_count": 15,
+    "o3_n": 30,
+    "o3_tied_modes": [
+      55
+    ],
+    "query": "Gremlin"
+  },
+  {
+    "delta": 10,
+    "gpt-5.5-low_mode": 88,
+    "gpt-5.5-low_mode_count": 22,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      88
+    ],
+    "o3_mode": 78,
+    "o3_mode_count": 18,
+    "o3_n": 30,
+    "o3_tied_modes": [
+      78
+    ],
+    "query": "Centaur"
+  },
+  {
+    "delta": 10,
+    "gpt-5.5-low_mode": 88,
+    "gpt-5.5-low_mode_count": 18,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      88
+    ],
+    "o3_mode": 78,
+    "o3_mode_count": 8,
+    "o3_n": 30,
+    "o3_tied_modes": [
+      78
+    ],
+    "query": "Chimera"
+  },
+  {
+    "delta": 10,
+    "gpt-5.5-low_mode": 88,
+    "gpt-5.5-low_mode_count": 10,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      82,
+      88
+    ],
+    "o3_mode": 78,
+    "o3_mode_count": 16,
+    "o3_n": 30,
+    "o3_tied_modes": [
+      78
+    ],
+    "query": "Minotaur"
+  },
+  {
+    "delta": 10,
+    "gpt-5.5-low_mode": 72,
+    "gpt-5.5-low_mode_count": 17,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      72
+    ],
+    "o3_mode": 62,
+    "o3_mode_count": 10,
+    "o3_n": 30,
+    "o3_tied_modes": [
+      62
+    ],
+    "query": "Orc"
+  },
+  {
+    "delta": 7,
+    "gpt-5.5-low_mode": 92,
+    "gpt-5.5-low_mode_count": 14,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      92
+    ],
+    "o3_mode": 85,
+    "o3_mode_count": 11,
+    "o3_n": 30,
+    "o3_tied_modes": [
+      85
+    ],
+    "query": "Mermaid"
+  },
+  {
+    "delta": 6,
+    "gpt-5.5-low_mode": 88,
+    "gpt-5.5-low_mode_count": 14,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      88
+    ],
+    "o3_mode": 82,
+    "o3_mode_count": 9,
+    "o3_n": 30,
+    "o3_tied_modes": [
+      78,
+      82
+    ],
+    "query": "Fairy"
+  },
+  {
+    "delta": 4,
+    "gpt-5.5-low_mode": 96,
+    "gpt-5.5-low_mode_count": 14,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      96
+    ],
+    "o3_mode": 92,
+    "o3_mode_count": 17,
+    "o3_n": 30,
+    "o3_tied_modes": [
+      92
+    ],
+    "query": "Dragon"
+  },
+  {
+    "delta": 4,
+    "gpt-5.5-low_mode": 92,
+    "gpt-5.5-low_mode_count": 26,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      92
+    ],
+    "o3_mode": 88,
+    "o3_mode_count": 16,
+    "o3_n": 30,
+    "o3_tied_modes": [
+      88
+    ],
+    "query": "Griffin"
+  },
+  {
+    "delta": 3,
+    "gpt-5.5-low_mode": 95,
+    "gpt-5.5-low_mode_count": 20,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      95
+    ],
+    "o3_mode": 92,
+    "o3_mode_count": 17,
+    "o3_n": 30,
+    "o3_tied_modes": [
+      92
+    ],
+    "query": "Pegasus"
+  },
+  {
+    "delta": 3,
+    "gpt-5.5-low_mode": 95,
+    "gpt-5.5-low_mode_count": 26,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      95
+    ],
+    "o3_mode": 92,
+    "o3_mode_count": 26,
+    "o3_n": 30,
+    "o3_tied_modes": [
+      92
+    ],
+    "query": "Phoenix"
+  },
+  {
+    "delta": 3,
+    "gpt-5.5-low_mode": 95,
+    "gpt-5.5-low_mode_count": 12,
+    "gpt-5.5-low_n": 30,
+    "gpt-5.5-low_tied_modes": [
+      95
+    ],
+    "o3_mode": 92,
+    "o3_mode_count": 11,
+    "o3_n": 30,
+    "o3_tied_modes": [
+      92
+    ],
+    "query": "Unicorn"
+  }
+]
