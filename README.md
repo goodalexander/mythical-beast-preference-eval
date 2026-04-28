@@ -23,13 +23,9 @@ python3 -m venv .venv
 pip install -e .
 ```
 
-The CLI loads `OPENAI_API_KEY` from the environment first, then from local pftasks env files:
+The CLI loads `OPENAI_API_KEY` from the environment first, then from `.env` in the repo root. You can also pass one or more private env files with `--env-file /path/to/.env`.
 
-- `/home/pfrpc/repos/pftasks/api/.env`
-- `/home/pfrpc/repos/pftasks/worker/.env`
-- `/home/pfrpc/pftasks-api.env`
-
-Secrets are not copied into this repo.
+Secrets are not copied into this repo. `.env`, raw JSONL outputs, virtualenvs, caches, and generated package metadata are ignored by Git.
 
 ## Run
 

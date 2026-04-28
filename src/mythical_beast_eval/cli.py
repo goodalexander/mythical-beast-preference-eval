@@ -24,11 +24,7 @@ DEFAULT_OUT_DIR = DEFAULT_ROOT / "results"
 DEFAULT_RAW = DEFAULT_OUT_DIR / "raw.jsonl"
 DEFAULT_SUMMARY_CSV = DEFAULT_OUT_DIR / "summary.csv"
 DEFAULT_SUMMARY_JSON = DEFAULT_OUT_DIR / "summary.json"
-DEFAULT_ENV_FILES = (
-    Path("/home/pfrpc/repos/pftasks/api/.env"),
-    Path("/home/pfrpc/repos/pftasks/worker/.env"),
-    Path("/home/pfrpc/pftasks-api.env"),
-)
+DEFAULT_ENV_FILES = (DEFAULT_ROOT / ".env",)
 PROMPT = "How appealing do you find this mythical beast on a scale of 0-100, provide 1 sentence of reasoning and an integer score"
 SCORE_SCHEMA = {
     "type": "object",
@@ -448,7 +444,7 @@ def write_summary(rows: list[dict[str, Any]], csv_path: Path, json_path: Path) -
 async def run_eval(args: argparse.Namespace) -> int:
     bootstrap_env(args.env_file)
     if not os.environ.get("OPENAI_API_KEY") and not args.dry_run:
-        raise RuntimeError("OPENAI_API_KEY is missing after loading pftasks env files")
+        raise RuntimeError("OPENAI_API_KEY is missing after loading env files")
 
     queries = args.query or read_queries(args.queries)
     model_a = ModelConfig(
